@@ -1381,9 +1381,10 @@
 
     // =========================================================================
     // 1. 40 HISTOLOGY QUESTIONS (BHS405 - ANIMAL TISSUES)
-    //    Round 1 (Q1-Q20): Multiple Choice
-    //    Round 2 (Q21-Q30): True / False
-    //    Round 3 (Q31-Q40): Matching & Application (incl. exact Q35, Q37, Q39)
+    //    Updated strictly on requested question numbers:
+    //    Q2, Q3, Q5, Q8, Q9, Q10, Q11, Q12, Q13, Q15, Q17, Q20,
+    //    Q21, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29, Q30, Q33,
+    //    Q35, Q37, Q39. All other question numbers kept unchanged.
     // =========================================================================
     const QUESTIONS = [
       // --- ROUND 1: MULTIPLE CHOICE (Q1 - Q20) ---
@@ -1401,27 +1402,27 @@
       },
       {
         id: 2, round: 1, type: "mcq",
-        question: "Which epithelial tissue lines the kidney tubules and specializes in secretion and absorption?",
+        question: "A patient has difficulty exchanging gases in the lungs. Which type of epithelial tissue allows substances to pass through a thin surface?",
         options: [
           "Simple squamous epithelium",
           "Simple cuboidal epithelium",
-          "Pseudostratified columnar epithelium",
-          "Stratified squamous epithelium"
+          "Stratified squamous epithelium",
+          "Transitional epithelium"
         ],
-        answer: 1,
-        explanation: "Simple cuboidal epithelium consists of a single layer of cube-shaped cells well suited for secretion and absorption in kidney tubules."
+        answer: 0,
+        explanation: "Simple squamous epithelium consists of a single layer of thin, flat cells that allows substances to pass through easily."
       },
       {
         id: 3, round: 1, type: "mcq",
-        question: "Which single-layered epithelial tissue with tall cells and microvilli commonly lines the stomach and small intestine?",
+        question: "A patient has a wound that requires tissue repair. Which connective tissue cell is mainly responsible for producing fibres and extracellular matrix?",
         options: [
-          "Simple squamous epithelium",
-          "Transitional epithelium",
-          "Simple columnar epithelium",
-          "Stratified cuboidal epithelium"
+          "Macrophages",
+          "Fibroblasts",
+          "Adipocytes",
+          "Mast cells"
         ],
-        answer: 2,
-        explanation: "Simple columnar epithelium lines most of the digestive tract, where microvilli increase surface area for nutrient absorption."
+        answer: 1,
+        explanation: "Fibroblasts produce fibres and extracellular matrix, which provide support to connective tissue."
       },
       {
         id: 4, round: 1, type: "mcq",
@@ -1437,15 +1438,15 @@
       },
       {
         id: 5, round: 1, type: "mcq",
-        question: "Which epithelial tissue has multiple cell layers to protect areas subjected to high friction and abrasion, such as the skin and oesophagus?",
+        question: "A patient sustains a bone fracture. Which type of connective tissue provides support and protection to the body?",
         options: [
-          "Simple columnar epithelium",
-          "Simple cuboidal epithelium",
-          "Stratified squamous epithelium",
-          "Simple squamous epithelium"
+          "Cartilage",
+          "Areolar tissue",
+          "Osseous tissue",
+          "Adipose tissue"
         ],
         answer: 2,
-        explanation: "Stratified squamous epithelium provides durable multilayered protection against mechanical abrasion (keratinised in skin, non-keratinised in oesophagus)."
+        explanation: "Osseous tissue is bone tissue. Its extracellular matrix contains collagen fibres and calcium phosphate crystals, which provide strength and support."
       },
       {
         id: 6, round: 1, type: "mcq",
@@ -1473,75 +1474,75 @@
       },
       {
         id: 8, round: 1, type: "mcq",
-        question: "Which loose connective tissue wraps and cushions organs beneath epithelia and contains fibroblasts, macrophages, and collagen/elastic fibres?",
+        question: "Which of the following is the main function of epithelial tissue?",
         options: [
-          "Areolar connective tissue",
-          "Dense regular connective tissue",
-          "Hyaline cartilage",
-          "Osseous tissue"
+          "To cover body surfaces and line internal organs",
+          "To produce body movement",
+          "To transmit nerve impulses",
+          "To store minerals in bones"
         ],
         answer: 0,
-        explanation: "Areolar connective tissue is a widely distributed loose packing tissue that supports epithelia and holds tissue fluids."
+        explanation: "Epithelial tissue covers external and internal body surfaces and also forms secretory glands."
       },
       {
         id: 9, round: 1, type: "mcq",
-        question: "Which connective tissue stores energy reserves as triglycerides, insulates against heat loss, and cushions organs such as the kidneys?",
+        question: "Epithelial tissue is classified according to which two characteristics?",
         options: [
-          "Reticular tissue",
-          "Adipose tissue",
-          "Dense regular tissue",
-          "Fibrocartilage"
+          "Colour and size",
+          "Cell arrangement and cell shape",
+          "Blood supply and location",
+          "Function and temperature"
         ],
         answer: 1,
-        explanation: "Adipose tissue is composed primarily of adipocytes packed with lipid droplets for energy storage, insulation, and padding."
+        explanation: "Epithelial tissue is classified according to the arrangement of cell layers and the shape of the cells."
       },
       {
         id: 10, round: 1, type: "mcq",
-        question: "Which connective tissue cell is mainly responsible for synthesising collagen fibres and extracellular matrix during tissue maintenance and repair?",
+        question: "What is the main function of neurons in nervous tissue?",
         options: [
-          "Erythrocytes",
-          "Fibroblasts",
-          "Osteoclasts",
-          "Chondroclasts"
+          "To store energy",
+          "To produce collagen fibres",
+          "To receive, send and process information",
+          "To protect bones"
         ],
-        answer: 1,
-        explanation: "Fibroblasts secrete protein fibres and ground substance that form the structural extracellular matrix of connective tissue."
+        answer: 2,
+        explanation: "Neurons are specialised cells that receive, send and process information in the body."
       },
       {
         id: 11, round: 1, type: "mcq",
-        question: "Which dense connective tissue forms tendons and ligaments with closely packed parallel collagen bundles that resist strong unidirectional pull?",
+        question: "A patient has an airway lining with ciliated epithelial cells. What is the function of cilia in this tissue?",
         options: [
-          "Areolar connective tissue",
-          "Dense irregular connective tissue",
-          "Dense regular connective tissue",
-          "Adipose tissue"
+          "To store fat",
+          "To move substances along the epithelial surface",
+          "To produce bone cells",
+          "To transmit nerve impulses"
         ],
-        answer: 2,
-        explanation: "Dense regular connective tissue aligns collagen bundles in parallel, giving tendons and ligaments high tensile strength."
+        answer: 1,
+        explanation: "Cilia are hair-like structures that help move materials along the epithelial surface."
       },
       {
         id: 12, round: 1, type: "mcq",
-        question: "Which connective tissue has collagen fibres arranged in random directions to resist tension from many angles, such as in the dermis of the skin?",
+        question: "A patient experiences damage to the heart muscle. Which type of muscle tissue is found in the heart?",
         options: [
-          "Dense irregular connective tissue",
-          "Dense regular connective tissue",
-          "Hyaline cartilage",
-          "Simple cuboidal epithelium"
+          "Skeletal muscle",
+          "Smooth muscle",
+          "Cardiac muscle",
+          "Connective tissue"
         ],
-        answer: 0,
-        explanation: "Dense irregular connective tissue withstands multi-directional pulling forces in the dermis and organ capsules."
+        answer: 2,
+        explanation: "Cardiac muscle is found in the heart and produces the contractions needed to pump blood."
       },
       {
         id: 13, round: 1, type: "mcq",
-        question: "Which glassy, smooth cartilage covers the articular ends of long bones, forms costal cartilages, and supports the trachea?",
+        question: "Which type of epithelial tissue commonly lines parts of the digestive tract and consists of a single layer of tall cells?",
         options: [
-          "Elastic cartilage",
-          "Fibrocartilage",
-          "Hyaline cartilage",
-          "Osseous tissue"
+          "Simple squamous epithelium",
+          "Simple cuboidal epithelium",
+          "Simple columnar epithelium",
+          "Transitional epithelium"
         ],
         answer: 2,
-        explanation: "Hyaline cartilage is the most abundant cartilage type, providing smooth low-friction joint surfaces and airway support."
+        explanation: "Simple columnar epithelium consists of one layer of tall, column-shaped cells and lines parts of the digestive tract."
       },
       {
         id: 14, round: 1, type: "mcq",
@@ -1557,15 +1558,15 @@
       },
       {
         id: 15, round: 1, type: "mcq",
-        question: "Which flexible cartilage contains abundant elastic fibres and maintains the shape of the external ear (pinna) and epiglottis?",
+        question: "A nurse studies the epithelial tissue lining a small kidney tubule. Which type of epithelium is commonly found in kidney tubules?",
         options: [
-          "Elastic cartilage",
-          "Fibrocartilage",
-          "Hyaline cartilage",
-          "Dense regular tissue"
+          "Simple squamous epithelium",
+          "Simple cuboidal epithelium",
+          "Stratified squamous epithelium",
+          "Transitional epithelium"
         ],
-        answer: 0,
-        explanation: "Elastic cartilage bends easily and springs back to its original shape in the external ear and epiglottis."
+        answer: 1,
+        explanation: "Simple cuboidal epithelium consists of a single layer of cube-shaped cells and is commonly found in kidney tubules."
       },
       {
         id: 16, round: 1, type: "mcq",
@@ -1581,15 +1582,15 @@
       },
       {
         id: 17, round: 1, type: "mcq",
-        question: "Why is blood classified as a fluid connective tissue?",
+        question: "A patient has an injury involving the lining of the oesophagus. Which type of epithelial tissue protects areas that experience friction and abrasion?",
         options: [
-          "It is avascular and forms skin",
-          "It consists of formed cellular elements suspended in a liquid extracellular matrix (plasma)",
-          "It contracts voluntarily to move bones",
-          "It contains intercalated discs"
+          "Simple squamous epithelium",
+          "Simple cuboidal epithelium",
+          "Stratified squamous epithelium",
+          "Simple columnar epithelium"
         ],
-        answer: 1,
-        explanation: "Blood arises from mesenchyme and consists of red cells, white cells, and platelets suspended in liquid plasma."
+        answer: 2,
+        explanation: "Stratified squamous epithelium has several layers of cells that protect underlying tissues from friction and abrasion."
       },
       {
         id: 18, round: 1, type: "mcq",
@@ -1617,87 +1618,112 @@
       },
       {
         id: 20, round: 1, type: "mcq",
-        question: "Which muscle tissue is spindle-shaped, non-striated, uninucleate, and involuntarily controls peristalsis and blood vessel diameter?",
+        question: "What is the main function of connective tissue?",
         options: [
-          "Smooth muscle",
-          "Skeletal muscle",
-          "Cardiac muscle",
-          "Nervous tissue"
+          "To protect and support other tissues and organs",
+          "To produce nerve impulses",
+          "To cover only the external body surface",
+          "To produce body heat through contraction"
         ],
         answer: 0,
-        explanation: "Smooth muscle lacks striations and operates involuntarily in hollow organs such as intestines, airways, and blood vessels."
+        explanation: "Connective tissue provides support and protection to other tissues and organs. It also helps with energy storage and fluid transport."
       },
 
       // --- ROUND 2: TRUE / FALSE (Q21 - Q30) ---
       {
-        id: 21, round: 2, type: "tf",
-        question: "Epithelial tissues are avascular and obtain nutrients by diffusion from blood vessels in the underlying connective tissue.",
-        options: ["TRUE", "FALSE"],
-        answer: 0,
-        explanation: "TRUE. Epithelia lack direct blood vessels and rely on diffusion across the basement membrane from underlying connective tissue."
-      },
-      {
-        id: 22, round: 2, type: "tf",
-        question: "Intercalated discs in cardiac muscle contain gap junctions and desmosomes that allow coordinated contraction of the heart.",
-        options: ["TRUE", "FALSE"],
-        answer: 0,
-        explanation: "TRUE. Desmosomes prevent cells from pulling apart while gap junctions rapidly pass electrical impulses between cardiac cells."
-      },
-      {
-        id: 23, round: 2, type: "tf",
-        question: "Smooth muscle is under voluntary conscious control and displays prominent dark-and-light striations.",
-        options: ["TRUE", "FALSE"],
+        id: 21, round: 2, type: "mcq",
+        question: "Which type of gland releases hormones?",
+        options: [
+          "Exocrine gland",
+          "Endocrine gland",
+          "Sweat gland",
+          "Sebaceous gland"
+        ],
         answer: 1,
-        explanation: "FALSE. Smooth muscle is involuntary and non-striated; voluntary striated muscle is skeletal muscle."
+        explanation: "Endocrine glands release hormones, while exocrine glands release secretions through ducts or directly onto an epithelial surface."
       },
       {
-        id: 24, round: 2, type: "tf",
-        question: "Mature cartilage cells called chondrocytes reside inside small cavities known as lacunae within an avascular matrix.",
-        options: ["TRUE", "FALSE"],
-        answer: 0,
-        explanation: "TRUE. Chondrocytes occupy lacunae in the firm, avascular cartilage extracellular matrix."
+        id: 22, round: 2, type: "mcq",
+        question: "Which statement correctly describes cartilage?",
+        options: [
+          "It contains a rich blood supply",
+          "It is made up of cells suspended in blood",
+          "It is avascular",
+          "It forms the outer layer of the skin"
+        ],
+        answer: 2,
+        explanation: "Cartilage is a type of connective tissue that does not have its own blood supply."
       },
       {
-        id: 25, round: 2, type: "tf",
-        question: "Goblet cells are unicellular exocrine glands interspersed in columnar epithelia that secrete protective mucus.",
-        options: ["TRUE", "FALSE"],
+        id: 23, round: 2, type: "mcq",
+        question: "A patient is recovering from a surgical wound. Which factor is important for successful tissue healing?",
+        options: [
+          "Poor blood supply",
+          "Inadequate nutrition",
+          "Adequate blood supply and nutrition",
+          "Reduced cell division"
+        ],
+        answer: 2,
+        explanation: "Tissue healing depends greatly on adequate blood supply and nutrition to support tissue repair."
+      },
+      {
+        id: 24, round: 2, type: "mcq",
+        question: "A patient has damaged connective tissue. Which type of fibre provides strength and support to connective tissue?",
+        options: [
+          "Collagen fibres",
+          "Nerve fibres",
+          "Muscle fibres",
+          "Epithelial cells"
+        ],
         answer: 0,
-        explanation: "TRUE. Goblet cells secrete mucin, which mixes with water to form protective mucus in respiratory and digestive linings."
+        explanation: "Collagen fibres provide strength and structural support to connective tissue."
+      },
+      {
+        id: 25, round: 2, type: "mcq",
+        question: "During tissue repair, which process helps produce new cells to replace damaged or lost cells?",
+        options: [
+          "Cell division",
+          "Muscle contraction",
+          "Hormone secretion",
+          "Fat storage"
+        ],
+        answer: 0,
+        explanation: "Tissue repair involves cell division to produce new cells. These cells may come from stem cells or migrating cells and then differentiate into mature cells."
       },
       {
         id: 26, round: 2, type: "tf",
-        question: "Neuroglial cells (neuroglia) outnumber neurons and help nourish, insulate, and protect neurons in nervous tissue.",
+        question: "Tissue healing depends partly on adequate blood supply and nutrition.",
         options: ["TRUE", "FALSE"],
         answer: 0,
-        explanation: "TRUE. Neuroglia provide metabolic support, myelination, and immune protection for neurons."
+        explanation: "Adequate blood supply and nutrition are important for supporting tissue repair and healing."
       },
       {
         id: 27, round: 2, type: "tf",
-        question: "Connective tissue cells are tightly packed side-by-side with almost no extracellular matrix between them.",
+        question: "Neuroglial cells help nourish and protect neurons in nervous tissue.",
         options: ["TRUE", "FALSE"],
-        answer: 1,
-        explanation: "FALSE. Tightly packed cells with minimal matrix describe epithelial tissue; connective tissue has abundant extracellular matrix."
+        answer: 0,
+        explanation: "Neuroglial cells support neurons by providing nourishment and protection."
       },
       {
         id: 28, round: 2, type: "tf",
-        question: "Skeletal muscle fibres are typically multinucleated with nuclei pushed to the periphery just beneath the sarcolemma.",
+        question: "Connective tissue cells are usually directly attached to one another without any extracellular matrix.",
         options: ["TRUE", "FALSE"],
-        answer: 0,
-        explanation: "TRUE. Skeletal muscle fibres form from fused myoblasts, giving each long fibre multiple peripheral nuclei."
+        answer: 1,
+        explanation: "Connective tissue cells are separated by an extracellular matrix, which contains ground substance and fibres."
       },
       {
         id: 29, round: 2, type: "tf",
-        question: "Cartilage heals very rapidly after injury because it has an exceptionally rich direct blood vessel supply.",
+        question: "Endocrine glands secrete hormones.",
         options: ["TRUE", "FALSE"],
-        answer: 1,
-        explanation: "FALSE. Cartilage is avascular, so nutrients diffuse slowly and cartilage repairs very slowly."
+        answer: 0,
+        explanation: "Endocrine glands produce and release hormones, while exocrine glands release secretions through ducts or onto an epithelial surface."
       },
       {
         id: 30, round: 2, type: "tf",
-        question: "The basement membrane anchors epithelial tissue to the underlying connective tissue and acts as a selective filter.",
+        question: "Cartilage contains a blood supply that allows nutrients to reach its cells directly.",
         options: ["TRUE", "FALSE"],
-        answer: 0,
-        explanation: "TRUE. The basement membrane (basal lamina + reticular lamina) supports epithelia and regulates molecular exchange."
+        answer: 1,
+        explanation: "Cartilage is avascular, meaning it does not contain its own blood vessels."
       },
 
       // --- ROUND 3: MATCHING & APPLICATION (Q31 - Q40) ---
@@ -1726,16 +1752,11 @@
         explanation: "Collagen resists pulling forces, elastin allows recoil (lungs/arteries), and reticular fibres form delicate networks in spleen and lymph nodes."
       },
       {
-        id: 33, round: 3, type: "match",
-        question: "Clinical Application: In a chronic smoker, normal ciliated airway epithelium converts into stratified squamous epithelium. What is this reversible adaptation?",
-        options: [
-          "Atrophy",
-          "Hypertrophy",
-          "Metaplasia",
-          "Fibrosis"
-        ],
-        answer: 2,
-        explanation: "Metaplasia replaces one mature cell type with a tougher type to survive chronic irritation, though protective ciliary clearance is lost."
+        id: 33, round: 3, type: "tf",
+        question: "Synovial membranes contain epithelial tissue and underlying connective tissue.",
+        options: ["TRUE", "FALSE"],
+        answer: 1,
+        explanation: "Synovial membranes contain only connective tissue and line the cavities of synovial joints."
       },
       {
         id: 34, round: 3, type: "match",
@@ -1751,15 +1772,15 @@
       },
       {
         id: 35, round: 3, type: "match",
-        question: "Match the membranes: [1. Mucous membrane | 2. Serous membrane | 3. Cutaneous membrane]",
+        question: "Match the following membranes with their correct descriptions. [1. Mucous membrane | 2. Serous membrane | 3. Cutaneous membrane]",
         options: [
-          "1-A (Lines cavities open to outside), 2-B (Covers organs & secretes watery fluid), 3-C (Forms skin)",
-          "1-B (Covers organs & secretes watery fluid), 2-C (Forms skin), 3-A (Lines cavities open to outside)",
-          "1-C (Forms skin), 2-A (Lines cavities open to outside), 3-B (Covers organs & secretes watery fluid)",
-          "1-A (Lines cavities open to outside), 2-C (Forms skin), 3-B (Covers organs & secretes watery fluid)"
+          "1-A (Lines body cavities that open to the outside), 2-B (Covers organ surfaces and secretes watery fluid), 3-C (Forms the skin and covers the external body)",
+          "1-B (Covers organ surfaces and secretes watery fluid), 2-C (Forms the skin and covers the external body), 3-A (Lines body cavities that open to the outside)",
+          "1-C (Forms the skin and covers the external body), 2-A (Lines body cavities that open to the outside), 3-B (Covers organ surfaces and secretes watery fluid)",
+          "1-A (Lines body cavities that open to the outside), 2-C (Forms the skin and covers the external body), 3-B (Covers organ surfaces and secretes watery fluid)"
         ],
         answer: 0,
-        explanation: "Mucous membranes line tracts open to the exterior, serous membranes line closed cavities with lubricating watery fluid, and the cutaneous membrane is the skin."
+        explanation: "Mucous membranes line body cavities that open to the outside. Serous membranes cover organ surfaces and secrete watery fluid. The cutaneous membrane forms the skin."
       },
       {
         id: 36, round: 3, type: "match",
@@ -1775,7 +1796,7 @@
       },
       {
         id: 37, round: 3, type: "match",
-        question: "Match the nervous tissue cells: [1. Neurons | 2. Neuroglial cells]",
+        question: "Match the nervous tissue cell with its correct function. [1. Neurons | 2. Neuroglial cells]",
         options: [
           "1-A (Nourish and protect neurons), 2-B (Receive, send and process information)",
           "1-B (Receive, send and process information), 2-A (Nourish and protect neurons)",
@@ -1783,7 +1804,7 @@
           "1-B (Store triglycerides), 2-A (Line urinary bladder)"
         ],
         answer: 1,
-        explanation: "Neurons are excitable cells that receive, transmit, and process electrical signals, while neuroglial cells nourish, support, and protect neurons."
+        explanation: "Neurons receive, send and process information. Neuroglial cells provide support, nourishment and protection."
       },
       {
         id: 38, round: 3, type: "match",
@@ -1799,7 +1820,7 @@
       },
       {
         id: 39, round: 3, type: "match",
-        question: "Match the gland types: [1. Endocrine gland | 2. Exocrine gland]",
+        question: "Match the gland type with its correct function. [1. Endocrine gland | 2. Exocrine gland]",
         options: [
           "1-A (Releases secretions through ducts or onto an epithelial surface), 2-B (Releases hormones)",
           "1-B (Releases hormones), 2-A (Releases secretions through ducts or onto an epithelial surface)",
@@ -1807,7 +1828,7 @@
           "1-B (Produces calcified bone), 2-A (Transmits nerve impulses)"
         ],
         answer: 1,
-        explanation: "Endocrine glands are ductless and release hormones into blood/interstitial fluid; exocrine glands release secretions via ducts or onto epithelial surfaces."
+        explanation: "Endocrine glands release hormones, while exocrine glands release their secretions through ducts or directly onto an epithelial surface."
       },
       {
         id: 40, round: 3, type: "match",
@@ -2222,6 +2243,21 @@
       { main: "#3730a3", light: "#a5b4fc", dark: "#1e1b4b" }
     ];
 
+    function isTwoOptionQuestion(q) {
+      return q.options.length === 2;
+    }
+
+    function getOptionLabels(q) {
+      if (isTwoOptionQuestion(q) && q.options[0] === "TRUE" && q.options[1] === "FALSE") {
+        return ["TRUE", "FALSE"];
+      }
+      return q.options.map((_, i) => ["A", "B", "C", "D"][i]);
+    }
+
+    function getOptionPalette(q) {
+      return isTwoOptionQuestion(q) ? TF_COLORS : MCQ_COLORS;
+    }
+
     function buildSpiralTrack() {
       const steps = 420;
       const cx = viewW * 0.50;
@@ -2400,13 +2436,14 @@
 
     function buildQuestionChain(q) {
       const isMobile = viewW < 560;
-      const ansR = isMobile ? (q.round === 2 ? 23 : 20) : (q.round === 2 ? 28 : 24);
+      const twoOpt = isTwoOptionQuestion(q);
+      const ansR = isMobile ? (twoOpt ? 23 : 20) : (twoOpt ? 28 : 24);
       const filR = isMobile ? 9 : 11;
       const gap = 5;
-      const spacersBetween = q.round === 2 ? 4 : 3;
+      const spacersBetween = twoOpt ? 4 : 3;
 
-      const labels = q.round === 2 ? ["TRUE", "FALSE"] : ["A", "B", "C", "D"];
-      const palette = q.round === 2 ? TF_COLORS : MCQ_COLORS;
+      const labels = getOptionLabels(q);
+      const palette = getOptionPalette(q);
 
       const nodes = [];
       const ansRefs = [];
@@ -2489,16 +2526,20 @@
         metaType.textContent = "Round 1 · Multiple Choice (Shoot 1 Marble A–D)";
       } else if (q.round === 2) {
         roundBadge.textContent = "Round 2: True or False";
-        metaType.textContent = "Round 2 · True / False (Shoot TRUE or FALSE)";
+        metaType.textContent = isTwoOptionQuestion(q)
+          ? "Round 2 · True / False (Shoot TRUE or FALSE)"
+          : "Round 2 · Multiple Choice (Shoot 1 Marble A–D)";
       } else {
         roundBadge.textContent = "Round 3: Matching & Application";
-        metaType.textContent = "Round 3 · Matching & Application (Shoot 1 Marble A–D)";
+        metaType.textContent = isTwoOptionQuestion(q)
+          ? "Round 3 · True / False (Shoot TRUE or FALSE)"
+          : "Round 3 · Matching & Application (Shoot 1 Marble A–D)";
       }
 
       buildQuestionChain(q);
 
-      const labels = q.round === 2 ? ["TRUE", "FALSE"] : ["A", "B", "C", "D"];
-      const palette = q.round === 2 ? TF_COLORS : MCQ_COLORS;
+      const labels = getOptionLabels(q);
+      const palette = getOptionPalette(q);
       const grid = document.getElementById("answerGrid");
       grid.innerHTML = "";
 
@@ -2519,7 +2560,7 @@
         const orb = document.createElement("div");
         orb.className = `answer-orb ${palette[i % palette.length].orbClass}`;
         orb.textContent = labels[i];
-        if (q.round === 2) orb.style.fontSize = "0.66rem";
+        if (labels[i].length > 1) orb.style.fontSize = "0.66rem";
 
         const txt = document.createElement("div");
         txt.className = "answer-text";
@@ -2560,7 +2601,7 @@
 
       const q = QUESTIONS[currentIdx];
       const isCorrect = !reachedSkull && chosenIndex === q.answer;
-      const labels = q.round === 2 ? ["TRUE", "FALSE"] : ["A", "B", "C", "D"];
+      const labels = getOptionLabels(q);
       const statusEl = document.getElementById("modalStatus");
 
       if (isCorrect) {
@@ -2612,7 +2653,9 @@
       updateHUD();
 
       const correctLabel = labels[q.answer];
-      const correctDisplay = q.round === 2 ? correctLabel : `${correctLabel}) ${q.options[q.answer]}`;
+      const correctDisplay = isTwoOptionQuestion(q) && q.options[q.answer] === correctLabel
+        ? correctLabel
+        : `${correctLabel}) ${q.options[q.answer]}`;
       document.getElementById("modalCorrectAnswer").textContent = correctDisplay;
       document.getElementById("modalExplanation").textContent = q.explanation;
 
@@ -3440,9 +3483,11 @@
       }
 
       if (!shotFired) {
+        const curQ = QUESTIONS[currentIdx];
+        const pal = curQ ? getOptionPalette(curQ) : MCQ_COLORS;
         const previewColor = hoverAnswerIndex >= 0 && answerMarbles[hoverAnswerIndex]
           ? answerMarbles[hoverAnswerIndex].color
-          : (QUESTIONS[currentIdx]?.round === 2 ? TF_COLORS[0] : MCQ_COLORS[0]);
+          : pal[0];
         const mGlow = 9.2 + Math.sin(clockTime * 8) * 1.0;
 
         ctx.beginPath();
