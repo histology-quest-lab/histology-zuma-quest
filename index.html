@@ -1386,7 +1386,7 @@
     //    Q21, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29, Q30, Q33,
     //    Q35, Q37, Q39. All other question numbers kept unchanged.
     // =========================================================================
-    const QUESTIONS = [
+   const QUESTIONS = [
       // --- ROUND 1: MULTIPLE CHOICE (Q1 - Q20) ---
       {
         id: 1, round: 1, type: "mcq",
@@ -1402,15 +1402,15 @@
       },
       {
         id: 2, round: 1, type: "mcq",
-        question: "A patient has difficulty exchanging gases in the lungs. Which type of epithelial tissue allows substances to pass through a thin surface?",
+        question: "A patient has involuntary peristalsis along the digestive tract and constriction of blood vessels. Which muscle tissue lacks striations and has spindle-shaped cells with a single central nucleus?",
         options: [
-          "Simple squamous epithelium",
-          "Simple cuboidal epithelium",
-          "Stratified squamous epithelium",
-          "Transitional epithelium"
+          "Skeletal muscle",
+          "Cardiac muscle",
+          "Smooth muscle",
+          "Dense regular connective tissue"
         ],
-        answer: 0,
-        explanation: "Simple squamous epithelium consists of a single layer of thin, flat cells that allows substances to pass through easily."
+        answer: 2,
+        explanation: "Smooth muscle cells are spindle-shaped, non-striated, and uninucleated, providing involuntary contraction in hollow organs, airways, and blood vessels."
       },
       {
         id: 3, round: 1, type: "mcq",
@@ -1486,15 +1486,15 @@
       },
       {
         id: 9, round: 1, type: "mcq",
-        question: "Epithelial tissue is classified according to which two characteristics?",
+        question: "A nurse reviews a case involving nerve fibre insulation outside the brain and spinal cord. Which glial cell forms myelin sheaths around individual peripheral nervous system (PNS) axons?",
         options: [
-          "Colour and size",
-          "Cell arrangement and cell shape",
-          "Blood supply and location",
-          "Function and temperature"
+          "Oligodendrocyte",
+          "Schwann cell",
+          "Chondrocyte",
+          "Osteoblast"
         ],
         answer: 1,
-        explanation: "Epithelial tissue is classified according to the arrangement of cell layers and the shape of the cells."
+        explanation: "Schwann cells myelinate axons in the peripheral nervous system (one Schwann cell typically wraps a segment of a single axon), whereas oligodendrocytes myelinate multiple axons in the central nervous system."
       },
       {
         id: 10, round: 1, type: "mcq",
@@ -1629,7 +1629,7 @@
         explanation: "Connective tissue provides support and protection to other tissues and organs. It also helps with energy storage and fluid transport."
       },
 
-      // --- ROUND 2: TRUE / FALSE (Q21 - Q30) ---
+      // --- ROUND 2: TRUE / FALSE & MULTIPLE CHOICE (Q21 - Q30) ---
       {
         id: 21, round: 2, type: "mcq",
         question: "Which type of gland releases hormones?",
@@ -1692,10 +1692,10 @@
       },
       {
         id: 26, round: 2, type: "tf",
-        question: "Tissue healing depends partly on adequate blood supply and nutrition.",
+        question: "Adipose tissue primarily stores energy as triglycerides while also providing thermal insulation and mechanical cushioning.",
         options: ["TRUE", "FALSE"],
         answer: 0,
-        explanation: "Adequate blood supply and nutrition are important for supporting tissue repair and healing."
+        explanation: "Adipocytes store triglycerides as a major energy reserve and help cushion organs and insulate the body against heat loss."
       },
       {
         id: 27, round: 2, type: "tf",
@@ -1720,39 +1720,39 @@
       },
       {
         id: 30, round: 2, type: "tf",
-        question: "Cartilage contains a blood supply that allows nutrients to reach its cells directly.",
+        question: "Elastic cartilage contains abundant elastic fibres that allow structures such as the external ear (auricle) and epiglottis to regain their shape after bending.",
         options: ["TRUE", "FALSE"],
-        answer: 1,
-        explanation: "Cartilage is avascular, meaning it does not contain its own blood vessels."
+        answer: 0,
+        explanation: "Elastic cartilage has a dense network of elastic fibres in its matrix, giving flexible support and recoil in structures like the auricle and epiglottis."
       },
 
       // --- ROUND 3: MATCHING & APPLICATION (Q31 - Q40) ---
-     {
-    id: 31,
-    round: 3,
-    type: "mcq",
-    question: "Select the most suitable match of the cell junctions & their functions.",
-    options: [
-      "Tight junction - Communication",
-      "Gap junction - Cell sealing",
-      "Desmosome - Cell attachment"
-    ],
-    answer: 2,
-    explanation: "Main function of Desmosome is to hold neighbouring cells firmly together."
-  },
-  {
-    id: 32,
-    round: 3,
-    type: "mcq",
-    question: "Select the most suitable match of the cell junctions & their functions.",
-    options: [
-      "Tight junction - Communication",
-      "Gap junction - Cell sealing",
-      "Desmosome - Cell attachment"
-    ],
-    answer: 2,
-    explanation: "Main function of Desmosome is to hold neighbouring cells firmly together."
-  },
+      {
+        id: 31,
+        round: 3,
+        type: "mcq",
+        question: "Select the most suitable match of the cell junctions & their functions.",
+        options: [
+          "Tight junction - Communication",
+          "Gap junction - Cell sealing",
+          "Desmosome - Cell attachment"
+        ],
+        answer: 2,
+        explanation: "Main function of Desmosome is to hold neighbouring cells firmly together."
+      },
+      {
+        id: 32,
+        round: 3,
+        type: "mcq",
+        question: "Select the most suitable match of the cell junctions & their functions.",
+        options: [
+          "Tight junction - Communication",
+          "Gap junction - Cell sealing",
+          "Desmosome - Cell attachment"
+        ],
+        answer: 2,
+        explanation: "Main function of Desmosome is to hold neighbouring cells firmly together."
+      },
       {
         id: 33, round: 3, type: "tf",
         question: "Synovial membranes contain epithelial tissue and underlying connective tissue.",
@@ -1760,96 +1760,91 @@
         answer: 1,
         explanation: "Synovial membranes contain only connective tissue and line the cavities of synovial joints."
       },
-      
-    
-   {
-    id: 34, round: 3, type: "match",
-    question: "Match: Transitional Epithelium",
-    options: [
-      "Absorbs nutrients (microvilli)",
-      "Stretches in urinary bladder",
-      "Sweeps mucus upward",
-      "Resists skin abrasion"
-    ],
-    answer: 1,
-    explanation: "Transitional epithelium lines the bladder, ureters and urethra, flattening as they fill so the lining stretches without tearing."
-  },
-  {
-    id: 35, round: 3, type: "match",
-    question: "Match: Intercalated Discs",
-    options: [
-      "Insulate CNS axons",
-      "Anchor epithelium to basement",
-      "Synchronize cardiac contraction",
-      "Store triglycerides"
-    ],
-    answer: 2,
-    explanation: "Intercalated discs, with desmosomes and gap junctions, link cardiomyocytes mechanically and electrically so the heart beats as one unit."
-  },
-  {
-    id: 36, round: 3, type: "match",
-    question: "Match: Goblet Cells",
-    options: [
-      "Make bone matrix",
-      "Absorb filtrate",
-      "Produce myelin",
-      "Secrete protective mucus"
-    ],
-    answer: 3,
-    explanation: "Goblet cells are unicellular glands in respiratory and intestinal epithelia that secrete mucin to trap particles and lubricate surfaces."
-  },
-  {
-    id: 37, round: 3, type: "match",
-    question: "Match: Oligodendrocytes",
-    options: [
-      "Myelinate CNS axons",
-      "Myelinate PNS axons",
-      "Engulf CNS debris",
-      "Form blood clots"
-    ],
-    answer: 0,
-    explanation: "Each oligodendrocyte myelinates several CNS axons; PNS axons are myelinated by Schwann cells, which is why demyelinating diseases differ in site."
-  },
-  {
-    id: 38, round: 3, type: "match",
-    question: "Match: Fibroblasts",
-    options: [
-      "Resorb bone",
-      "Secrete collagen and matrix",
-      "Release histamine",
-      "Secrete antibodies"
-    ],
-    answer: 1,
-    explanation: "Fibroblasts build the connective tissue matrix and are central to wound repair; mast cells release histamine and plasma cells secrete antibodies."
-  },
-  {
-    id: 39, round: 3, type: "match",
-    question: "Match: Desmosomes",
-    options: [
-      "Seal intercellular space",
-      "Pass ions between cells",
-      "Resist cell separation",
-      "Anchor to basement membrane"
-    ],
-    answer: 2,
-    explanation: "Desmosomes are strong adhesion junctions that resist shearing forces, especially in skin and other stratified epithelia."
-  },
-  {
-    id: 40, round: 3, type: "match",
-    question: "Match: Dense Regular Tissue",
-    options: [
-      "Cushions intervertebral discs",
-      "Stores fat",
-      "Supports lymph nodes",
-      "Tendon and ligament strength"
-    ],
-    answer: 3,
-    explanation: "Dense regular connective tissue has parallel type I collagen bundles that give strong one-direction tensile strength in tendons and ligaments."
-  }
-
-
+      {
+        id: 34, round: 3, type: "match",
+        question: "Match: Transitional Epithelium",
+        options: [
+          "Absorbs nutrients (microvilli)",
+          "Stretches in urinary bladder",
+          "Sweeps mucus upward",
+          "Resists skin abrasion"
+        ],
+        answer: 1,
+        explanation: "Transitional epithelium lines the bladder, ureters and urethra, flattening as they fill so the lining stretches without tearing."
+      },
+      {
+        id: 35, round: 3, type: "match",
+        question: "Match: Intercalated Discs",
+        options: [
+          "Insulate CNS axons",
+          "Anchor epithelium to basement",
+          "Synchronize cardiac contraction",
+          "Store triglycerides"
+        ],
+        answer: 2,
+        explanation: "Intercalated discs, with desmosomes and gap junctions, link cardiomyocytes mechanically and electrically so the heart beats as one unit."
+      },
+      {
+        id: 36, round: 3, type: "match",
+        question: "Match: Goblet Cells",
+        options: [
+          "Make bone matrix",
+          "Absorb filtrate",
+          "Produce myelin",
+          "Secrete protective mucus"
+        ],
+        answer: 3,
+        explanation: "Goblet cells are unicellular glands in respiratory and intestinal epithelia that secrete mucin to trap particles and lubricate surfaces."
+      },
+      {
+        id: 37, round: 3, type: "match",
+        question: "Match: Oligodendrocytes",
+        options: [
+          "Myelinate CNS axons",
+          "Myelinate PNS axons",
+          "Engulf CNS debris",
+          "Form blood clots"
+        ],
+        answer: 0,
+        explanation: "Each oligodendrocyte myelinates several CNS axons; PNS axons are myelinated by Schwann cells, which is why demyelinating diseases differ in site."
+      },
+      {
+        id: 38, round: 3, type: "match",
+        question: "Match: Fibroblasts",
+        options: [
+          "Resorb bone",
+          "Secrete collagen and matrix",
+          "Release histamine",
+          "Secrete antibodies"
+        ],
+        answer: 1,
+        explanation: "Fibroblasts build the connective tissue matrix and are central to wound repair; mast cells release histamine and plasma cells secrete antibodies."
+      },
+      {
+        id: 39, round: 3, type: "match",
+        question: "Match: Desmosomes",
+        options: [
+          "Seal intercellular space",
+          "Pass ions between cells",
+          "Resist cell separation",
+          "Anchor to basement membrane"
+        ],
+        answer: 2,
+        explanation: "Desmosomes are strong adhesion junctions that resist shearing forces, especially in skin and other stratified epithelia."
+      },
+      {
+        id: 40, round: 3, type: "match",
+        question: "Match: Dense Regular Tissue",
+        options: [
+          "Cushions intervertebral discs",
+          "Stores fat",
+          "Supports lymph nodes",
+          "Tendon and ligament strength"
+        ],
+        answer: 3,
+        explanation: "Dense regular connective tissue has parallel type I collagen bundles that give strong one-direction tensile strength in tendons and ligaments."
+      }
     ];
-
     // =========================================================================
     // 2. FIREBASE FIRESTORE V10 INTEGRATION + LOCALSTORAGE FALLBACK
     // =========================================================================
